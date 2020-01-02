@@ -19,3 +19,13 @@ then we applied the DI (dependency injection) to mapping the configuration of ou
 and add one interface and 2 public class IJwtIssuerOptions,JwtIssuer,JwtIssuerFactory
 
 ![UmlDiagrammConfigJWT](https://user-images.githubusercontent.com/16887977/71672016-0ebe5680-2d75-11ea-9a80-101ee9bafc29.png)
+
+* create controller to generate an acces token : 
+  1. create JwtIssuerController in our project : 
+  1. create a Login action :  find user by her email and create token
+  1. create a methode to generate a access token : 
+      * Create Issuer, Subject, Email,  Unique Id and IssuedAt claims.
+      * Collect user roles (claims) from storage
+      * Create JWT based on configuration parameters and secret key.
+      * Send token to caller
+     
