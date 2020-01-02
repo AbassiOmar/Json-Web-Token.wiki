@@ -25,9 +25,7 @@ These are a set of predefined claims which are not mandatory but recommended
 
            * iat Issued at. Sets the date when the JWT was created.
 
-           * jti Unique identifier for the JWT. 
-
-             Use for a one time token and prevent token replay.
+           * jti Unique identifier for the JWT.Use for a one time token and prevent token replay.
 
 => All registered claims dates are in the Unix Epoch date format 
 and describe the seconds after UTC time 1 January 1970.
