@@ -7,12 +7,11 @@ we can use JWT for Authorization or exchange information
    * signature
   ## header :  
 contains tow parts the type of the token and digning algorithm  used  example : {"alg": "HS256","typ":"JWT"}
-  ## Payload :
-    this part contain the claims we can found three types of claims registred,private and public
+  ## Payload: 
+this part contain the claims we can found three types of claims registred,private and public
              
      1.  Registred claim: 
-These are a set of predefined claims which are not mandatory 
-but recommended 
+These are a set of predefined claims which are not mandatory but recommended 
            * iss Issuer Identifies who issued the JWT.
            * sub Subject Identifies the principal (read user) of the JWT.
            * aud Audience Identifies recipients the JWT is intended for.
