@@ -9,8 +9,8 @@ we can use JWT for Authorization or exchange information
 contains tow parts the type of the token and digning algorithm  used  example : {"alg": "HS256","typ":"JWT"}
   ## Payload: 
 this part contain the claims we can found three types of claims registred,private and public
-             
-     1.  Registred claim: 
+         
+1.  Registred claim: 
 These are a set of predefined claims which are not mandatory but recommended 
            * iss Issuer Identifies who issued the JWT.
            * sub Subject Identifies the principal (read user) of the JWT.
@@ -21,15 +21,15 @@ These are a set of predefined claims which are not mandatory but recommended
            * jti Unique identifier for the JWT. 
              Use for a one time token and prevent token replay.
 
-       => All registered claims dates are in the Unix Epoch date format 
+=> All registered claims dates are in the Unix Epoch date format 
 and describe the seconds after UTC time 1 January 1970.
 
-     2. Public Claims : 
+2. Public Claims : 
          Public claims contain more general information for example 'name'. 
          Public names are also registered to prevent 
          collision with other claims.
 
-     3. Private Claims: 
+3. Private Claims: 
          A private claim is agreed between issuer and audience. 
          Always check if a private claim does not collide with existing claims. 
          The claim 'role' is private claim example we will use later on.
