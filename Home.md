@@ -6,6 +6,8 @@ Welcome to the Json-Web-Token wiki!
 
 [3. Create JWT Issuer](https://github.com/AbassiOmar/Json-Web-Token/wiki/Create-a-JWT-Server)
 
+[4. Create and Init DataBase](https://github.com/AbassiOmar/Json-Web-Token/wiki/Create-and-Update-Database)
+
 
 
 
