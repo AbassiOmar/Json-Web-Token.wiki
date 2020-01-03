@@ -10,6 +10,7 @@ Welcome to the Json-Web-Token wiki!
 
 [5. Test - Swagger](https://github.com/AbassiOmar/Json-Web-Token/wiki/5.-Swagger)
 
+[6. Create Protected Rest Api](https://github.com/AbassiOmar/Json-Web-Token/wiki/6.-Create-Protected-Rest-Api)
 
 
 
